@@ -46,3 +46,11 @@
 Для отчётности подключён Allure.
 
 [Проект, инструкция по запуску и скриншот отчёта](hw4-api-tests/README.md)
+
+## Домашнее задание 5. Веб-автотесты
+
+Автоматизированы три задачи UI Testing Playground: Client Side Delay,
+Overlapped Element и File Upload. Использованы Selenide, Cucumber,
+паттерн Page Object и отчётность Allure.
+
+[Проект, инструкция по запуску и отчёт](hw5-web-tests/README.md)
